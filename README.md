@@ -121,9 +121,3 @@ proyecto-redes/
   docs/                reporte, diagramas y capturas
   simulacion/          archivo .pkt de Packet Tracer
 ```
-
-## Uso de inteligencia artificial
-
-Se usó Claude (Anthropic) como apoyo para [describir aquí en qué]. Todo el
-código fue revisado, ejecutado y probado por el autor, quien puede
-explicarlo. Ver el detalle en el reporte técnico.
