@@ -1,8 +1,6 @@
 # Punto de venta en red (PDV)
 
-Proyecto Final Integrador – Redes (1145C) – Instituto Tecnológico de Sonora
-
-**Autor:** [tu nombre]
+Proyecto Final
 
 ## ¿Qué hace?
 
